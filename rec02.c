@@ -1,4 +1,7 @@
-
+/*
+Nikesh Paudyal
+Euid: np0811
+*/
 #include <stdio.h>
 #include<stdlib.h>
 
